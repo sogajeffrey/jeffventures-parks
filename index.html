@@ -140,7 +140,6 @@
       .badge.op-disney { background: var(--teal); color: #fff; }
       .badge.op-universal { background: var(--navy); color: #f3ead2; }
       .badge.op-sixflags { background: var(--coral); color: #fff; }
-      .badge.op-cedarfair { background: #7c4a12; color: #fff; }
       .badge.op-indie { background: #475569; color: #fff; }
       @media (prefers-color-scheme: dark) { .badge.op-universal { background: var(--gold); color: #191204; } }
       .badge.video { background: var(--gold); color: #191204; }
@@ -312,13 +311,13 @@
             { id: "hGlEkzKr8Mw", title: "West Coast Racers Coaster at Six Flags Magic Mountain" },
             { id: "8xA6ngOyUD8", title: "Roller Coaster Tower at Six Flags Magic Mountain" }
           ] },
-        { name: "California's Great America", where: "Santa Clara, California", region: "California", op: "Cedar Fair",
+        { name: "California's Great America", where: "Santa Clara, California", region: "California", op: "Six Flags",
           visited: ["Aug 2, 2019"],
           note: "The South Bay's own park, an easy drive from home. One clip so far: a coaster ride.",
           videos: [
             { id: "DjkDXCLUhaQ", title: "Roller Coaster at California's Great America" }
           ] },
-        { name: "Knott's Berry Farm", where: "Buena Park, California", region: "California", op: "Cedar Fair",
+        { name: "Knott's Berry Farm", where: "Buena Park, California", region: "California", op: "Six Flags",
           visited: ["Jul 13, 2017"],
           note: "The Buena Park classic, a short hop from Disneyland — a 2017 visit, with no clips from it on the channel.",
           videos: [] },
@@ -402,7 +401,7 @@
       ];
 
       var REGION_ORDER = ["California", "Florida", "Japan", "China"];
-      var OP_CLASS = { "Disney": "op-disney", "Universal": "op-universal", "Six Flags": "op-sixflags", "Cedar Fair": "op-cedarfair", "Independent": "op-indie" };
+      var OP_CLASS = { "Disney": "op-disney", "Universal": "op-universal", "Six Flags": "op-sixflags", "Independent": "op-indie" };
       var TOTAL_VIDEOS = PARKS.reduce(function (n, p) { return n + p.videos.length; }, 0);
 
       /* ----- Clip player ----- */
