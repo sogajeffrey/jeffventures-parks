@@ -1,0 +1,22 @@
+# Theme Parks — JeffVentures
+
+> The theme parks Jeff Su has visited — Disneyland, Walt Disney World, Tokyo Disney, Universal, Epic Universe, and Six Flags — with the ride videos he filmed at each one.
+> https://parks.jeffventures.org/
+
+## What this site is
+
+A single-page hub listing every theme park Jeff has visited, grouped by region (California, Florida, Japan, China), with the years and dates of each visit. Each park card links the ride-throughs, POVs, parades, and fireworks videos Jeff filmed there on his YouTube channel.
+
+## Sections
+
+- **On Camera** — featured ride videos, starting with a front-row ride on Radiator Springs Racers, plus a full Rise of the Resistance ride-through, Pooh's Hunny Hunt in Tokyo, a dragon over Epic Universe, West Coast Racers at Magic Mountain, and more.
+- **The Parks** — the full park list by region. Parks include Disneyland and Disney California Adventure (Anaheim), Walt Disney World (Orlando), Tokyo Disneyland and Tokyo DisneySea, Shanghai Disneyland, Universal Studios Hollywood and Orlando, Universal Epic Universe, Universal Studios Japan, Six Flags Magic Mountain, Six Flags Discovery Kingdom, and California's Great America. 47 videos come from the channel's Disney Parks and Universal / Epic Universe / Six Flags playlists, plus a Great America clip that never made it into a playlist.
+
+## JeffVentures network
+
+- [JeffVentures](https://jeffventures.org/) — home
+- [Videos](https://videos.jeffventures.org/) — full video library
+- [Shows](https://shows.jeffventures.org/) — concerts and shows
+- [JeffEats](https://jeffeats.jeffventures.org/) — food picks and reviews
+- Ski conditions: [Tahoe](https://tahoe.jeffventures.org/), [Utah](https://utah.jeffventures.org/), [Colorado](https://colorado.jeffventures.org/), [Canada](https://canada.jeffventures.org/), [Japan](https://japan.jeffventures.org/), [Ice Coast](https://icecoast.jeffventures.org/)
+- [YouTube — @jeffventures25](https://www.youtube.com/@jeffventures25)
